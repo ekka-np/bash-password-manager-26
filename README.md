@@ -124,7 +124,7 @@ character without runtime weight.
 
 ```bash
 git clone https://github.com/ekka-np/bash_password_manager_26.git
-cd bash_password_manager_26/v-2.0
+cd bash_password_manager_26
 chmod +x password_manager.sh
 ./password_manager.sh
 ```
